@@ -1,0 +1,20 @@
+
+
+# List of sandwich orders
+sandwich_orders = ['tuna', 'ham', 'turkey', 'veggie', 'chicken']
+
+# Empty list for finished sandwiches
+finished_sandwiches = []
+
+# Loop through the sandwich orders
+while sandwich_orders:
+    current_sandwich = sandwich_orders.pop(0)
+    print(f"I made your {current_sandwich} sandwich.")
+    
+    # Move the sandwich to the finished list
+    finished_sandwiches.append(current_sandwich)
+
+# Print all finished sandwiches
+print("\nSandwiches that were made:")
+for sandwich in finished_sandwiches:
+    print(f"- {sandwich.title()} sandwich")
